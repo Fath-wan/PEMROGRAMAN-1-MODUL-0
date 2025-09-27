@@ -1,0 +1,6 @@
+print("#"*35)
+print("#                                 #")
+print("#    FATHONI AKHMAD KURNIAWAN     #")
+print("#         2510817210013           #")
+print("#                                 #")
+print("#"*35)
